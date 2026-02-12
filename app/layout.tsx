@@ -8,8 +8,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Alex Chen | Python & AI Developer',
-  description: 'Portfolio of Alex Chen - Python Developer & AI Engineer specializing in Machine Learning, Deep Learning, and Web Development',
+  title: 'Pallav Choudhary | Python & AI Developer',
+  description: 'Portfolio of Pallav Choudhary - Python Developer & AI Engineer specializing in Machine Learning, Deep Learning, and Web Development',
   generator: 'v0.app',
   icons: {
     icon: [

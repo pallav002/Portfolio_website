@@ -34,17 +34,17 @@ export function About() {
 
         <div className="space-y-6 text-muted-foreground leading-relaxed text-center md:text-left">
           <p className="text-lg">
-            I'm a Python developer and AI engineer with over 5 years of experience 
-            creating innovative solutions. My journey in tech started with a curiosity 
+            I'm a Python developer and AI engineer with over 5 years of experience
+            creating innovative solutions. My journey in tech started with a curiosity
             about how machines can learn and make decisions.
           </p>
           <p>
-            Currently, I focus on building machine learning models, developing RESTful APIs, 
-            and creating full-stack web applications. I love working at the intersection of 
+            Currently, I focus on building machine learning models, developing RESTful APIs,
+            and creating full-stack web applications. I love working at the intersection of
             data science and software engineering, where I can leverage AI to solve real-world problems.
           </p>
           <p>
-            When I'm not coding, you'll find me contributing to open-source projects, 
+            When I'm not coding, you'll find me contributing to open-source projects,
             writing technical articles, or exploring the latest advancements in artificial intelligence.
           </p>
         </div>

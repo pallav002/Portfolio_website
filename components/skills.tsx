@@ -58,12 +58,12 @@ export function Skills() {
               key={skill.name}
               className="group flex flex-col items-center gap-4 p-6 rounded-2xl bg-card border border-border hover:border-accent/50 hover:shadow-lg transition-all duration-300"
             >
-              <div 
+              <div
                 className="w-14 h-14 rounded-xl flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300"
                 style={{ backgroundColor: `${skill.color}15` }}
               >
-                <skill.icon 
-                  className="w-8 h-8" 
+                <skill.icon
+                  className="w-8 h-8"
                   style={{ color: skill.color }}
                 />
               </div>
